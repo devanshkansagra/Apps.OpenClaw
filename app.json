@@ -1,0 +1,15 @@
+{
+    "id": "7805323c-e5ed-4474-a312-e8e50969579f",
+    "version": "0.0.1",
+    "requiredApiVersion": "^1.44.0",
+    "iconFile": "icon.png",
+    "author": {
+        "name": "Devansh Kansagra",
+        "homepage": "https://github.com/devanshkansagra",
+        "support": "https://github.com/devanshkansagra"
+    },
+    "name": "OpenClaw",
+    "nameSlug": "openclaw",
+    "classFile": "OpenClawApp.ts",
+    "description": "OpenClaw Integration for Rocket.Chat"
+}
